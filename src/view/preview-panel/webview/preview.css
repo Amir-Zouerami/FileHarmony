@@ -65,16 +65,15 @@ h2 {
     /* Red */
 }
 
-/* --- NEW STYLES --- */
-.change-type.conflict {
+.change-type.conflict_target_newer {
     color: #e74c3c;
-    /* Red - High severity */
 }
+
 
 .change-type.warning_only_in_target {
     color: #f39c12;
-    /* Orange - Medium severity */
 }
+
 
 /* --- END NEW STYLES --- */
 

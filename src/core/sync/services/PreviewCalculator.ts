@@ -78,7 +78,7 @@ export class PreviewCalculator {
 						const targetStat = await fs.promises.stat(targetEntryPath);
 
 						if (await areFilesDifferent(sourceEntryPath, sourceStat, targetEntryPath, targetStat)) {
-							const changeType = sourceStat.mtimeMs > targetStat.mtimeMs ? 'UPDATE' : 'CONFLICT';
+							const changeType = sourceStat.mtimeMs > targetStat.mtimeMs ? 'UPDATE' : 'CONFLICT_TARGET_NEWER';
 
 							changes.push({
 								type: changeType,

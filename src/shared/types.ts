@@ -1,7 +1,7 @@
 import type { WEBVIEW_MESSAGES_FROM, WEBVIEW_MESSAGES_TO } from './constants';
 
 export interface ChangeLog {
-	type: 'CREATE' | 'UPDATE' | 'DELETE' | 'CONFLICT' | 'WARNING_ONLY_IN_TARGET';
+	type: 'CREATE' | 'UPDATE' | 'DELETE' | 'CONFLICT_TARGET_NEWER' | 'WARNING_ONLY_IN_TARGET';
 	relativePath: string;
 	sourcePath?: string;
 	targetPath?: string;

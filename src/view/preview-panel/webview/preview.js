@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
 				item.className = 'change-item';
 
 				// --- Make CONFLICT items clickable for diffing ---
-				if (change.type === 'UPDATE' || change.type === 'CONFLICT') {
+				if (change.type === 'UPDATE' || change.type === 'CONFLICT_TARGET_NEWER') {
 					item.classList.add('updateable');
 					item.title = 'Click to view diff';
 					/**
@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		};
 
 		// --- Render in a logical order ---
-		renderGroup('Conflicts (Target is Newer)', 'CONFLICT');
+		renderGroup('Conflicts (Target is Newer)', 'CONFLICT_TARGET_NEWER');
 		renderGroup('Files to be Updated', 'UPDATE');
 		renderGroup('Files to be Created', 'CREATE');
 		renderGroup('Files to be Deleted', 'DELETE');

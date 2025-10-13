@@ -29,7 +29,7 @@ File Harmony is a Visual Studio Code extension engineered for developers who nee
 
 - **High-Performance, Real-Time File Watching:** Uses `chokidar` to efficiently watch for file changes and sync them in real-time with minimal performance overhead.
 - **Advanced, Configurable Conflict Resolution:** Never accidentally overwrite work. Define exactly how the extension should behave when it detects that a target file has been modified externally.
-- **Comprehensive "Dry Run" Sync Previews:** See a full, color-coded report of all pending creations, updates, deletions, and conflicts before you commit to a manual sync.
+- **Comprehensive "Dry Run" Sync Previews:** See a full, color-coded report of all pending creations, updates, and deletions. It also clearly identifies conflicts where the target file is newer than the source before you commit to a manual sync.
 - **Integrated Side-by-Side Diff Viewing:** From the preview panel, open a standard VS Code diff view for any file marked for update or conflict to inspect the changes.
 - **Persistent & Actionable Error States:** A robust UI state that ensures you never miss a critical sync error. The status bar will remain in an error state until you manually acknowledge it.
 - **Glob-Powered, Multi-level Ignore Patterns:** Use powerful and familiar glob patterns (`**/node_modules`) to precisely exclude files and folders from the synchronization process.

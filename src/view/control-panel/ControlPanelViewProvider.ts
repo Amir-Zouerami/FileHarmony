@@ -193,6 +193,8 @@ class ControlPanelViewProvider implements vscode.WebviewViewProvider {
 		await this.stateManager.updateEphemeralState({ syncStatus });
 		await this.updateWatchers(syncStatus);
 		this.logger.showInfo('Configuration Saved!');
+
+		this.updateWebview();
 	}
 
 	/**
